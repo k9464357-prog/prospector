@@ -1,0 +1,4 @@
+requests
+python-dotenv
+anthropic
+streamlit>=1.31
